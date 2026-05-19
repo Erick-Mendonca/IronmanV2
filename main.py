@@ -8,7 +8,7 @@ nome_maior, maior_pontos, dataJogada = maior_pontuador()
 pygame.init()
 
 while True:
-    nome = input("Informe o Nome do Competidor:")
+    nome = input("Nickname :")
     if len(nome) > 0: 
         break
     else:
@@ -74,8 +74,8 @@ def jogar():
                 movimentoXPersona = 0
                 
         
-        posicaoXPersona = posicaoXPersona + movimentoXPersona          
-        posicaoYPersona = posicaoYPersona + movimentoYPersona            
+        posicaoXPersona = posicaoXPersona + movimentoXPersona
+        posicaoYPersona = posicaoYPersona + movimentoYPersona
         if posicaoXPersona < 0 :
             posicaoXPersona = 0
         elif posicaoXPersona > 685:
@@ -223,5 +223,5 @@ def start():
 
         pygame.display.update()
         relogio.tick(60)
-           
+
 start()
